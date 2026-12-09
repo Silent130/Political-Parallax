@@ -1,8 +1,8 @@
-# Political Parallax 1
+# Political Parallax: Word Embeddings Quantify 150 years of Political Stereotypes 
 
 How the company of six political labels (the words that sit near them in word-vector space) and their
 tone (whether they sit nearer pleasant or unpleasant words) changed in printed English from the 1850s to
-the 1990s. The labels are communist, capitalist, socialist, fascist, democrat and republican. The
+the 1990s. The group labels are communist, capitalist, socialist, fascist, democrat and republican. The
 measurements use the HistWords word vectors (Hamilton, Leskovec and Jurafsky 2016) of two corpora:
 ENGALL (Google Books, all English) and COHA (the Corpus of Historical American English).
 
@@ -55,6 +55,10 @@ The code checks that every file it needs is present before it starts, and lists 
 
 ```
 python political_parallax.py
+```
+or if you want to use notebooks with cells
+```
+python political_parallax.ipynb
 ```
 
 - `--data DIR` reads the data from somewhere other than `./data`.
@@ -162,7 +166,7 @@ Each part's folder holds the following:
 
 Most items come as both a `.csv` and a `.png`.
 
-## References
+## References for code-side of the project
 
 - An, J., Kwak, H. and Ahn, Y.-Y. (2018). SemAxis: a lightweight framework to characterize
   domain-specific word semantics beyond sentiment. *Proceedings of ACL 2018*.
